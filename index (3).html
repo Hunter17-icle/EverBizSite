@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Profit Blueprint — EverBizLobby</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<script src="https://gumroad.com/js/gumroad.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0f0e0d;--ink-2:#3d3b38;--ink-3:#7a7773;--ink-4:#b5b2ad;
+  --paper:#faf9f7;--paper-2:#f3f1ed;--paper-3:#e8e5df;
+  --ng:#1a3a2a;--ng-mid:#4a7c5e;--ng-light:#e8f0eb;
+  --us:#1a2540;--us-mid:#2d5a8e;--us-light:#e6eff7;
+  --uk:#1a1a40;--uk-mid:#4040a0;--uk-light:#eeeeff;
+  --gold:#c49a3c;--gold-light:#fdf6e3;
+  --orange:#d4581a;--orange-light:#fdf0e8;
+  --r:10px;--r-lg:16px;
+  --shadow:0 1px 3px rgba(15,14,13,.06),0 4px 16px rgba(15,14,13,.08);
+  --shadow-lg:0 8px 32px rgba(15,14,13,.12),0 2px 8px rgba(15,14,13,.06);
+  --ff-d:'DM Serif Display',Georgia,serif;
+  --ff-b:'DM Sans',sans-serif;
+  --nav-h:64px
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);background:var(--paper);color:var(--ink);overflow-x:hidden}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--paper-2)}::-webkit-scrollbar-thumb{background:var(--paper-3);border-radius:3px}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:4px 11px;border-radius:20px}
+.badge-ng{background:var(--ng-light);color:var(--ng)}
+.badge-us{background:var(--us-light);color:var(--us)}
+.badge-uk{background:var(--uk-light);color:var(--uk)}
+.badge-gold{background:var(--gold-light);color:#7a5a1a}
+.badge-orange{background:var(--orange-light);color:var(--orange)}
+.stars{color:var(--gold);letter-spacing:2px}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--ff-b);font-size:14px;font-weight:600;padding:12px 26px;border-radius:var(--r);border:none;cursor:pointer;transition:all .2s;text-decoration:none;white-space:nowrap}
+.btn-ng{background:var(--ng);color:#fff}.btn-ng:hover{background:#0f2319;transform:translateY(-1px);box-shadow:0 6px 20px rgba(26,58,42,.35)}
+.btn-us{background:var(--us);color:#fff}.btn-us:hover{background:#111930;transform:translateY(-1px);box-shadow:0 6px 20px rgba(26,37,64,.35)}
+.btn-uk{background:var(--uk);color:#fff}.btn-uk:hover{background:#111128;transform:translateY(-1px);box-shadow:0 6px 20px rgba(26,26,64,.35)}
+.btn-orange{background:var(--orange);color:#fff}.btn-orange:hover{background:#b84c16;transform:translateY(-1px);box-shadow:0 6px 20px rgba(212,88,26,.35)}
+.btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--paper-3)}.btn-outline:hover{border-color:var(--ink-3);background:var(--paper-2)}
+.btn-ghost{background:transparent;color:var(--ink-2);border:none}.btn-ghost:hover{background:var(--paper-2)}
+.btn-lg{padding:15px 34px;font-size:16px}
+.btn-sm{padding:7px 15px;font-size:12px}
+.btn-full{width:100%}
+.gumroad-button-logo{display:none!important}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);background:rgba(250,249,247,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--paper-3)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:100%}
+.nav-logo{font-family:var(--ff-d);font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.nav-logo span{color:var(--ng-mid)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{font-size:14px;color:var(--ink-2);text-decoration:none;padding:6px 13px;border-radius:8px;transition:all .15s}
+.nav-links a:hover,.nav-links a.active{color:var(--ink);background:var(--paper-2)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
+.hamburger span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px}
+.mobile-menu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:var(--paper);border-bottom:1px solid var(--paper-3);padding:12px 24px 20px;z-index:99;box-shadow:var(--shadow-lg)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;font-size:16px;color:var(--ink);text-decoration:none;padding:12px 0;border-bottom:1px solid var(--paper-3)}
+
+/* PAGES */
+.page{display:none;padding-top:var(--nav-h);min-height:100vh}
+.page.active{display:block}
+
+/* URGENCY */
+.urgency-banner{background:var(--orange);color:#fff;text-align:center;padding:10px 24px;font-size:13px;font-weight:500}
+.urgency-banner strong{font-weight:700}
+
+/* SECTION HEADERS */
+.section-header{text-align:center;margin-bottom:48px}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ng-mid);margin-bottom:10px}
+.section-header h2{font-family:var(--ff-d);font-size:clamp(26px,3.5vw,40px);color:var(--ink);letter-spacing:-.02em;line-height:1.15}
+.section-header p{font-size:16px;color:var(--ink-3);margin-top:12px;max-width:540px;margin-left:auto;margin-right:auto;font-weight:300;line-height:1.65}
+
+/* HERO */
+.hero{padding:72px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-150px;right:-200px;width:580px;height:580px;border-radius:50%;background:radial-gradient(circle,#e8f0eb 0%,transparent 70%);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1fr 400px;gap:60px;align-items:center}
+.hero-eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.hero-eyebrow-line{width:28px;height:2px;background:var(--orange)}
+.hero-eyebrow span{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+.hero h1{font-family:var(--ff-d);font-size:clamp(34px,4.5vw,56px);line-height:1.08;letter-spacing:-.025em;color:var(--ink);margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--ng-mid)}
+.hero-sub{font-size:17px;line-height:1.7;color:var(--ink-2);margin-bottom:28px;font-weight:300}
+.hero-bullets{list-style:none;margin-bottom:28px;display:flex;flex-direction:column;gap:9px}
+.hero-bullets li{display:flex;align-items:flex-start;gap:9px;font-size:14px;color:var(--ink-2);font-weight:300}
+.hero-bullets li::before{content:'✓';color:var(--ng-mid);font-weight:700;flex-shrink:0;margin-top:1px}
+.hero-cta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hero-trust{display:flex;align-items:center;gap:16px;margin-top:18px;flex-wrap:wrap}
+.hero-trust-item{font-size:12px;color:var(--ink-3);display:flex;align-items:center;gap:5px}
+
+/* EDITION SELECTOR (hero right) */
+.edition-selector-card{background:var(--paper);border-radius:var(--r-lg);box-shadow:var(--shadow-lg);overflow:hidden;border:1px solid var(--paper-3)}
+.edition-tabs{display:grid;grid-template-columns:repeat(3,1fr)}
+.edition-tab{padding:12px 8px;text-align:center;cursor:pointer;font-size:12px;font-weight:600;color:var(--ink-3);background:var(--paper-2);border-bottom:2px solid transparent;transition:all .2s;letter-spacing:.03em}
+.edition-tab.active-ng{color:var(--ng);border-bottom-color:var(--ng);background:var(--paper)}
+.edition-tab.active-us{color:var(--us);border-bottom-color:var(--us);background:var(--paper)}
+.edition-tab.active-uk{color:var(--uk);border-bottom-color:var(--uk);background:var(--paper)}
+.edition-panel{display:none;padding:24px}
+.edition-panel.active{display:block}
+.ed-cover{height:200px;border-radius:var(--r);display:flex;flex-direction:column;align-items:center;justify-content:center;margin-bottom:18px;position:relative}
+.ed-cover-flag{font-size:36px;margin-bottom:8px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.3))}
+.ed-cover-title{font-family:var(--ff-d);font-size:17px;color:#fff;letter-spacing:-.01em;text-align:center;line-height:1.25}
+.ed-cover-sub{font-size:11px;color:rgba(255,255,255,.55);margin-top:5px;letter-spacing:.06em;text-transform:uppercase}
+.ed-price-row{display:flex;align-items:baseline;gap:8px;margin-bottom:14px}
+.ed-price{font-family:var(--ff-d);font-size:34px;color:var(--ink)}
+.ed-original{font-size:16px;color:var(--ink-4);text-decoration:line-through}
+.ed-save{font-size:12px;font-weight:600;color:var(--ng-mid);background:var(--ng-light);padding:2px 9px;border-radius:20px}
+.ed-coupon{background:var(--gold-light);border:1.5px dashed var(--gold);border-radius:var(--r);padding:10px 14px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.ed-coupon-code{font-size:14px;font-weight:700;color:var(--orange);letter-spacing:.06em;font-family:monospace}
+.ed-meta{display:flex;flex-direction:column;gap:6px;margin-top:14px;padding-top:14px;border-top:1px solid var(--paper-3);font-size:12px}
+.ed-meta-row{display:flex;justify-content:space-between}
+.ed-meta-row span:first-child{color:var(--ink-3)}
+.ed-meta-row span:last-child{font-weight:500;color:var(--ink)}
+
+/* TRUST STRIP */
+.trust-strip{background:var(--ink);padding:13px 0}
+.trust-items{display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:7px;font-size:12px;color:rgba(250,249,247,.6)}
+.trust-item svg{color:var(--gold);flex-shrink:0}
+
+/* EDITIONS GRID */
+.editions-section{padding:80px 0;background:var(--paper-2)}
+.editions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ed-card{background:var(--paper);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);transition:all .3s ease;border:2px solid transparent;display:flex;flex-direction:column}
+.ed-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.ed-card.ng:hover{border-color:var(--ng)}
+.ed-card.us:hover{border-color:var(--us)}
+.ed-card.uk:hover{border-color:var(--uk)}
+.ed-card-cover{height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;position:relative}
+.ed-card-flag{font-size:48px;margin-bottom:10px;filter:drop-shadow(0 2px 12px rgba(0,0,0,.3))}
+.ed-card-name{font-family:var(--ff-d);font-size:19px;color:#fff;letter-spacing:-.01em;line-height:1.25}
+.ed-card-badge{position:absolute;top:14px;right:14px}
+.ed-card-body{padding:22px;flex:1;display:flex;flex-direction:column}
+.ed-card-price-row{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
+.ed-card-price{font-family:var(--ff-d);font-size:30px;color:var(--ink)}
+.ed-card-original{font-size:15px;color:var(--ink-4);text-decoration:line-through}
+.ed-card-description{font-size:13px;color:var(--ink-3);line-height:1.65;font-weight:300;flex:1;margin-bottom:18px}
+.ed-card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.ed-card-tag{font-size:11px;padding:3px 9px;border-radius:20px;font-weight:500}
+.ed-card-cta{margin-top:auto}
+
+/* COMPARISON TABLE */
+.comparison-section{padding:80px 0}
+.compare-table{width:100%;border-collapse:collapse;font-size:14px}
+.compare-table th{padding:14px 20px;text-align:left;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);border-bottom:2px solid var(--paper-3)}
+.compare-table th:not(:first-child){text-align:center}
+.compare-table td{padding:14px 20px;border-bottom:1px solid var(--paper-3);color:var(--ink-2);vertical-align:middle}
+.compare-table td:not(:first-child){text-align:center}
+.compare-table tr:hover td{background:var(--paper-2)}
+.compare-table .feature-name{font-weight:500;color:var(--ink)}
+.col-ng{color:var(--ng);font-weight:600}
+.col-us{color:var(--us);font-weight:600}
+.col-uk{color:var(--uk);font-weight:600}
+.check{font-size:16px}
+.compare-header-ng{background:var(--ng);color:#fff;border-radius:var(--r) var(--r) 0 0;padding:10px 20px;text-align:center;font-weight:600;font-size:13px}
+.compare-header-us{background:var(--us);color:#fff;border-radius:var(--r) var(--r) 0 0;padding:10px 20px;text-align:center;font-weight:600;font-size:13px}
+.compare-header-uk{background:var(--uk);color:#fff;border-radius:var(--r) var(--r) 0 0;padding:10px 20px;text-align:center;font-weight:600;font-size:13px}
+
+/* PAIN POINTS */
+.pain-section{padding:72px 0;background:var(--paper-2)}
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pain-card{background:var(--paper);border-radius:var(--r-lg);padding:26px;border-left:4px solid var(--paper-3);transition:border-color .2s}
+.pain-card:hover{border-left-color:var(--orange)}
+.pain-card h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.pain-card p{font-size:13px;color:var(--ink-3);line-height:1.65;font-weight:300}
+
+/* PHASES */
+.phases-section{padding:80px 0}
+.phases-grid{display:flex;flex-direction:column;gap:14px}
+.phase-block{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--paper-3)}
+.phase-header{display:flex;align-items:center;gap:16px;padding:18px 24px;cursor:pointer;background:var(--paper);transition:background .15s;user-select:none}
+.phase-header:hover{background:var(--paper-2)}
+.phase-num{width:38px;height:38px;border-radius:9px;background:var(--ng);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.phase-title-wrap{flex:1}
+.phase-title{font-size:15px;font-weight:600;color:var(--ink)}
+.phase-weeks{font-size:12px;color:var(--ink-3);margin-top:2px}
+.phase-chevron{font-size:16px;color:var(--ink-4);transition:transform .3s}
+.phase-block.open .phase-chevron{transform:rotate(180deg)}
+.phase-body{display:none;padding:0 24px 22px;background:var(--paper)}
+.phase-block.open .phase-body{display:block}
+.chapter-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.chapter-item{display:flex;align-items:flex-start;gap:10px;padding:12px;background:var(--paper-2);border-radius:var(--r)}
+.ch-num{font-size:11px;font-weight:700;color:var(--ng-mid);width:22px;flex-shrink:0;padding-top:2px}
+.ch-title{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.ch-desc{font-size:12px;color:var(--ink-3);font-weight:300;line-height:1.5}
+
+/* BONUS */
+.bonus-section{padding:64px 0;background:linear-gradient(135deg,#0f2319 0%,#1a3a2a 100%)}
+.bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bonus-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:22px}
+.bonus-icon{font-size:26px;margin-bottom:10px}
+.bonus-title{font-size:14px;font-weight:600;color:#fff;margin-bottom:5px}
+.bonus-desc{font-size:12px;color:rgba(255,255,255,.5);line-height:1.55;font-weight:300}
+
+/* TESTIMONIALS */
+.testimonials{padding:72px 0}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.testi-card{background:var(--paper);border:1px solid var(--paper-3);border-radius:var(--r-lg);padding:26px;position:relative}
+.testi-card::before{content:'\201C';font-family:var(--ff-d);font-size:60px;color:var(--paper-3);position:absolute;top:8px;left:20px;line-height:1}
+.testi-text{font-size:14px;line-height:1.7;color:var(--ink-2);font-weight:300;margin-bottom:18px;padding-top:18px}
+.testi-author{display:flex;align-items:center;gap:10px}
+.testi-avatar{width:40px;height:40px;border-radius:50%;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.testi-name{font-size:13px;font-weight:600;color:var(--ink)}
+.testi-role{font-size:11px;color:var(--ink-3)}
+.testi-edition{display:inline-block;margin-top:3px}
+
+/* WHO */
+.who-section{padding:72px 0;background:var(--paper-2)}
+.who-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.who-card{background:var(--paper);border-radius:var(--r-lg);padding:20px 24px;display:flex;align-items:flex-start;gap:12px;box-shadow:var(--shadow)}
+.who-check{width:26px;height:26px;border-radius:50%;background:var(--ng-light);color:var(--ng);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.who-text{font-size:13px;color:var(--ink-2);line-height:1.65;font-weight:300}
+
+/* FINAL BUY */
+.buy-section{padding:80px 0}
+.buy-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:960px;margin:0 auto}
+.buy-card{border-radius:var(--r-lg);padding:32px;border:2px solid var(--paper-3);text-align:center;position:relative;transition:all .25s;background:var(--paper)}
+.buy-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.buy-card.featured{border-color:var(--ng)}
+.buy-card-badge-wrap{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.buy-flag{font-size:44px;margin-bottom:14px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.1))}
+.buy-card h3{font-family:var(--ff-d);font-size:20px;color:var(--ink);margin-bottom:6px;letter-spacing:-.01em}
+.buy-card-market{font-size:12px;color:var(--ink-3);margin-bottom:18px;font-weight:300}
+.buy-card-price{font-family:var(--ff-d);font-size:42px;color:var(--ink)}
+.buy-card-original{font-size:16px;color:var(--ink-4);text-decoration:line-through;margin-left:6px}
+.buy-card-save{font-size:12px;color:var(--ng-mid);font-weight:600;margin-bottom:20px;margin-top:4px}
+.buy-coupon{background:var(--gold-light);border:1.5px dashed var(--gold);border-radius:var(--r);padding:10px 14px;margin-bottom:18px}
+.buy-coupon-label{font-size:11px;color:var(--ink-3);margin-bottom:3px}
+.buy-coupon-code{font-size:16px;font-weight:700;color:var(--orange);letter-spacing:.08em;font-family:monospace}
+.buy-includes{list-style:none;text-align:left;margin-bottom:22px;display:flex;flex-direction:column;gap:7px}
+.buy-includes li{font-size:13px;color:var(--ink-2);display:flex;align-items:flex-start;gap:8px;font-weight:300}
+.buy-includes li::before{content:'✓';color:var(--ng-mid);font-weight:700;flex-shrink:0}
+.buy-guarantee{font-size:11px;color:var(--ink-4);margin-top:12px;display:flex;align-items:center;justify-content:center;gap:5px}
+
+/* NEWSLETTER */
+.newsletter{padding:64px 0;background:var(--ink)}
+.newsletter-inner{max-width:500px;margin:0 auto;text-align:center}
+.newsletter h2{font-family:var(--ff-d);font-size:32px;color:var(--paper);margin-bottom:10px;letter-spacing:-.02em}
+.newsletter p{font-size:15px;color:rgba(250,249,247,.5);margin-bottom:24px;font-weight:300}
+.newsletter-form{display:flex;gap:10px}
+.newsletter-input{flex:1;padding:12px 16px;border:1px solid rgba(255,255,255,.12);border-radius:var(--r);background:rgba(255,255,255,.06);color:var(--paper);font-size:14px;font-family:var(--ff-b)}
+.newsletter-input::placeholder{color:rgba(255,255,255,.3)}
+.newsletter-input:focus{outline:none;border-color:rgba(255,255,255,.3)}
+
+/* FOOTER */
+footer{background:var(--paper-2);border-top:1px solid var(--paper-3);padding:48px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:36px}
+.footer-logo{font-family:var(--ff-d);font-size:20px;color:var(--ink);margin-bottom:10px}
+.footer-logo span{color:var(--ng-mid)}
+.footer-brand p{font-size:13px;color:var(--ink-3);line-height:1.65;font-weight:300;max-width:280px}
+.footer-col h4{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:14px}
+.footer-col a{display:block;font-size:13px;color:var(--ink-2);text-decoration:none;margin-bottom:9px;transition:color .15s}
+.footer-col a:hover{color:var(--ng-mid)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;padding-top:20px;border-top:1px solid var(--paper-3);font-size:12px;color:var(--ink-4)}
+
+/* ABOUT */
+.about-hero{padding:72px 0}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-inner h1{font-family:var(--ff-d);font-size:clamp(28px,3.5vw,46px);line-height:1.15;color:var(--ink);margin-bottom:20px;letter-spacing:-.02em}
+.about-inner p{font-size:15px;color:var(--ink-2);line-height:1.75;margin-bottom:14px;font-weight:300}
+.about-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:48px 0;text-align:center;border-top:1px solid var(--paper-3);border-bottom:1px solid var(--paper-3)}
+.stat-num{font-family:var(--ff-d);font-size:40px;color:var(--ng)}
+.stat-label{font-size:12px;color:var(--ink-3);margin-top:4px}
+
+/* BLOG */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding-bottom:72px}
+.blog-card{border-radius:var(--r-lg);overflow:hidden;background:var(--paper);box-shadow:var(--shadow);cursor:pointer;transition:all .3s}
+.blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.blog-cover{height:150px;display:flex;align-items:center;justify-content:center;font-size:42px}
+.blog-body{padding:18px}
+.blog-cat{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ng-mid);margin-bottom:7px}
+.blog-title{font-size:15px;font-weight:600;color:var(--ink);line-height:1.35;margin-bottom:7px}
+.blog-excerpt{font-size:12px;color:var(--ink-3);line-height:1.6;font-weight:300}
+.blog-footer{display:flex;align-items:center;justify-content:space-between;margin-top:13px;padding-top:13px;border-top:1px solid var(--paper-3);font-size:12px}
+.blog-read{color:var(--ng-mid);font-weight:500}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .editions-grid{grid-template-columns:1fr 1fr}
+  .buy-cards{grid-template-columns:1fr 1fr}
+  .about-inner{grid-template-columns:1fr}
+  .about-stats{grid-template-columns:repeat(2,1fr)}
+  .testi-grid{grid-template-columns:1fr 1fr}
+  .bonus-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero{padding:44px 0 32px}
+  .pain-grid,.who-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .editions-grid{grid-template-columns:1fr}
+  .bonus-grid{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .buy-cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+  .footer-bottom{flex-direction:column;gap:8px;text-align:center}
+  .newsletter-form{flex-direction:column}
+  .about-stats{grid-template-columns:1fr 1fr}
+  .compare-table{font-size:12px}
+  .compare-table th,.compare-table td{padding:10px 12px}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp .5s ease both}
+.d1{animation-delay:.06s}.d2{animation-delay:.13s}.d3{animation-delay:.2s}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#" onclick="showPage('home')">EverBiz<span>Lobby</span></a>
+      <div class="nav-links">
+        <a href="#" id="nav-home" class="active" onclick="showPage('home')">Home</a>
+        <a href="#" id="nav-editions" onclick="showPage('editions')">All Editions</a>
+        <a href="#" id="nav-about" onclick="showPage('about')">About</a>
+        <a href="#" id="nav-blog" onclick="showPage('blog')">Blog</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <a class="btn btn-orange btn-sm" href="#" onclick="showPage('editions')">View All Editions</a>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="showPage('home');toggleMenu()">Home</a>
+  <a href="#" onclick="showPage('editions');toggleMenu()">All Editions</a>
+  <a href="#" onclick="showPage('about');toggleMenu()">About</a>
+  <a href="#" onclick="showPage('blog');toggleMenu()">Blog</a>
+</div>
+
+<!-- ══════════════════════════ HOME ══════════════════════════ -->
+<main id="page-home" class="page active">
+
+  <div class="urgency-banner">
+    ⏰ <strong>Limited-Time:</strong> Use code <strong>PROFIT30</strong> at checkout for 30% off — price goes up at the end of the week.
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-eyebrow fade-up">
+            <div class="hero-eyebrow-line"></div>
+            <span>Now available in 3 editions — Nigeria · USA · UK</span>
+          </div>
+          <h1 class="fade-up d1">Stop Working <em>In</em> Your Business.<br>Start Getting Paid <em>By</em> It.</h1>
+          <p class="hero-sub fade-up d2">The 90-day profit blueprint that takes small business owners from scattered hustle to structured, predictable income — adapted for your exact market and currency.</p>
+          <ul class="hero-bullets fade-up d2">
+            <li>Fully localised for Nigeria 🇳🇬, the USA 🇺🇸, and the UK 🇬🇧</li>
+            <li>15 chapters · 5 phases · 13 weeks · 5 ready-to-use templates</li>
+            <li>Real costs, real currency, real market advice — no Western fluff</li>
+            <li>One-time payment · Instant PDF download · No subscription</li>
+          </ul>
+          <div class="hero-cta fade-up d3">
+            <button class="btn btn-ng btn-lg" onclick="showPage('editions')">Choose Your Edition →</button>
+            <button class="btn btn-outline btn-lg" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">See What's Inside</button>
+          </div>
+          <div class="hero-trust fade-up d3">
+            <div class="hero-trust-item">🔒 Secure Gumroad checkout</div>
+            <div class="hero-trust-item">⚡ Instant download</div>
+            <div class="hero-trust-item">📱 Phone · tablet · laptop</div>
+          </div>
+        </div>
+
+        <!-- Edition selector widget -->
+        <div class="edition-selector-card fade-up d2">
+          <div class="edition-tabs">
+            <div class="edition-tab active-ng" id="tab-ng" onclick="switchTab('ng')">🇳🇬 Nigeria</div>
+            <div class="edition-tab" id="tab-us" onclick="switchTab('us')">🇺🇸 USA</div>
+            <div class="edition-tab" id="tab-uk" onclick="switchTab('uk')">🇬🇧 UK</div>
+          </div>
+
+          <!-- NG PANEL -->
+          <div class="edition-panel active" id="panel-ng">
+            <div class="ed-cover" style="background:linear-gradient(145deg,#0f2319,#1a3a2a,#2d6644)">
+              <div class="ed-cover-flag">🇳🇬</div>
+              <div class="ed-cover-title">The Profit Blueprint</div>
+              <div class="ed-cover-sub">Nigeria Edition</div>
+            </div>
+            <div class="ed-price-row">
+              <span class="ed-price">$15</span>
+              <span class="ed-original">$21.43</span>
+              <span class="ed-save">Save 30%</span>
+            </div>
+            <div class="ed-coupon">
+              <div>
+                <div style="font-size:11px;color:var(--ink-3);margin-bottom:2px">Coupon code:</div>
+                <span class="ed-coupon-code">PROFIT30</span>
+              </div>
+              <button class="btn btn-sm btn-outline" onclick="copyCode()" id="copyBtn" style="margin-left:auto;flex-shrink:0">Copy</button>
+            </div>
+            <a class="btn btn-ng btn-full gumroad-button" href="https://everbizlobby.gumroad.com/l/ezpah" data-gumroad-overlay-checkout="true" target="_blank">Buy Now — Instant Download</a>
+            <div class="ed-meta">
+              <div class="ed-meta-row"><span>Currency</span><span>USD / NGN</span></div>
+              <div class="ed-meta-row"><span>Market context</span><span>Nigerian small business</span></div>
+              <div class="ed-meta-row"><span>Covers</span><span>NEPA, Paystack, Naira</span></div>
+            </div>
+          </div>
+
+          <!-- US PANEL -->
+          <div class="edition-panel" id="panel-us">
+            <div class="ed-cover" style="background:linear-gradient(145deg,#0f1830,#1a2540,#2d5a8e)">
+              <div class="ed-cover-flag">🇺🇸</div>
+              <div class="ed-cover-title">The Profit Blueprint</div>
+              <div class="ed-cover-sub">USA Edition</div>
+            </div>
+            <div class="ed-price-row">
+              <span class="ed-price">$8.50</span>
+              <span class="ed-original">$12.14</span>
+              <span class="ed-save">Save 30%</span>
+            </div>
+            <div class="ed-coupon">
+              <div>
+                <div style="font-size:11px;color:var(--ink-3);margin-bottom:2px">Coupon code:</div>
+                <span class="ed-coupon-code">PROFIT30</span>
+              </div>
+              <button class="btn btn-sm btn-outline" onclick="copyCode()" style="margin-left:auto;flex-shrink:0">Copy</button>
+            </div>
+            <a class="btn btn-us btn-full gumroad-button" href="https://everbizlobby.gumroad.com/l/fckjh" data-gumroad-overlay-checkout="true" target="_blank">Buy Now — Instant Download</a>
+            <div class="ed-meta">
+              <div class="ed-meta-row"><span>Currency</span><span>USD</span></div>
+              <div class="ed-meta-row"><span>Market context</span><span>US sole proprietors & LLCs</span></div>
+              <div class="ed-meta-row"><span>Covers</span><span>Schedule C, Stripe, Square</span></div>
+            </div>
+          </div>
+
+          <!-- UK PANEL -->
+          <div class="edition-panel" id="panel-uk">
+            <div class="ed-cover" style="background:linear-gradient(145deg,#0f0f28,#1a1a40,#4040a0)">
+              <div class="ed-cover-flag">🇬🇧</div>
+              <div class="ed-cover-title">The Profit Blueprint</div>
+              <div class="ed-cover-sub">UK Edition</div>
+            </div>
+            <div class="ed-price-row">
+              <span class="ed-price">$8.50</span>
+              <span class="ed-original">$12.14</span>
+              <span class="ed-save">Save 30%</span>
+            </div>
+            <div class="ed-coupon">
+              <div>
+                <div style="font-size:11px;color:var(--ink-3);margin-bottom:2px">Coupon code:</div>
+                <span class="ed-coupon-code">PROFIT30</span>
+              </div>
+              <button class="btn btn-sm btn-outline" onclick="copyCode()" style="margin-left:auto;flex-shrink:0">Copy</button>
+            </div>
+            <a class="btn btn-uk btn-full gumroad-button" href="https://everbizlobby.gumroad.com/l/shnjmh" data-gumroad-overlay-checkout="true" target="_blank">Buy Now — Instant Download</a>
+            <div class="ed-meta">
+              <div class="ed-meta-row"><span>Currency</span><span>GBP / USD</span></div>
+              <div class="ed-meta-row"><span>Market context</span><span>UK sole traders & Ltd Co.</span></div>
+              <div class="ed-meta-row"><span>Covers</span><span>HMRC, MTD, GoCardless</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-items">
+        <div class="trust-item"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Secure Gumroad checkout</div>
+        <div class="trust-item"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>Instant PDF download</div>
+        <div class="trust-item"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v11a2 2 0 002 2z"/></svg>Visa · Mastercard · PayPal</div>
+        <div class="trust-item"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>One-time payment · no subscription</div>
+        <div class="trust-item">🌍 3 editions — Nigeria · USA · UK</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIN POINTS -->
+  <section class="pain-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Sound Familiar?</div>
+        <h2>The Problems This Blueprint Solves</h2>
+        <p>Regardless of which country you're in, small business owners face the same core problems — just with different local flavours.</p>
+      </div>
+      <div class="pain-grid">
+        <div class="pain-card"><h3>❌ Busy every day — money never adds up</h3><p>You open early, close late, take every order. At the end of the month your account looks the same. You're not lazy. You're running the wrong system.</p></div>
+        <div class="pain-card"><h3>❌ Pricing by guesswork — bleeding silently</h3><p>You price by watching competitors. But nobody told you about all the silent costs eating your margin — whether that's NEPA in Nigeria, energy bills in the UK, or delivery costs in the US.</p></div>
+        <div class="pain-card"><h3>❌ Advice that doesn't match your reality</h3><p>Generic business content ignores your local market. We've built separate editions for Nigerian, American, and British business owners — with real numbers, real platforms, real compliance.</p></div>
+        <div class="pain-card"><h3>❌ No system — just hustle on repeat</h3><p>No clear revenue target, no plan for slow months, no way to know if you're actually growing. Every week feels like starting from scratch.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S INSIDE -->
+  <section class="phases-section" id="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Inside Every Edition</div>
+        <h2>15 Chapters · 5 Phases · 13 Weeks</h2>
+        <p>A complete 90-day action system — not a motivational book. All numbers and examples are localised for your edition.</p>
+      </div>
+      <div class="phases-grid">
+        <div class="phase-block open">
+          <div class="phase-header" onclick="togglePhase(this)">
+            <div class="phase-num">1</div>
+            <div class="phase-title-wrap"><div class="phase-title">Know Where You Stand</div><div class="phase-weeks">Weeks 1–2 · Chapters 1–3</div></div>
+            <div class="phase-chevron">▾</div>
+          </div>
+          <div class="phase-body">
+            <ul class="chapter-list">
+              <li class="chapter-item"><span class="ch-num">Ch.1</span><div><div class="ch-title">The Honest Audit</div><div class="ch-desc">A 30-minute audit of your finances so you finally know your real profit number — not the one you assume.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.2</span><div><div class="ch-title">What Business Are You Actually In?</div><div class="ch-desc">Use the Core Offer Finder to identify the one product or service you should be scaling — it's where 80% of your profit lives.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.3</span><div><div class="ch-title">Your Real Customer</div><div class="ch-desc">Score every customer on the Customer Value Matrix. Stop pouring energy into the wrong people.</div></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="phase-block">
+          <div class="phase-header" onclick="togglePhase(this)">
+            <div class="phase-num">2</div>
+            <div class="phase-title-wrap"><div class="phase-title">Fix Your Pricing and Positioning</div><div class="phase-weeks">Weeks 3–4 · Chapters 4–6</div></div>
+            <div class="phase-chevron">▾</div>
+          </div>
+          <div class="phase-body">
+            <ul class="chapter-list">
+              <li class="chapter-item"><span class="ch-num">Ch.4</span><div><div class="ch-title">Stop Undercharging</div><div class="ch-desc">Calculate your true unit cost — including every silent killer — and build a price that actually makes you money.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.5</span><div><div class="ch-title">Position or Perish</div><div class="ch-desc">Craft a one-sentence positioning statement that makes you memorable and stops you competing on price alone.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.6</span><div><div class="ch-title">Packages and Tiers</div><div class="ch-desc">Structure your offers so your best customers have a clear path to spend more — without you having to push.</div></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="phase-block">
+          <div class="phase-header" onclick="togglePhase(this)">
+            <div class="phase-num">3</div>
+            <div class="phase-title-wrap"><div class="phase-title">Build Systems That Run Without You</div><div class="phase-weeks">Weeks 5–7 · Chapters 7–10</div></div>
+            <div class="phase-chevron">▾</div>
+          </div>
+          <div class="phase-body">
+            <ul class="chapter-list">
+              <li class="chapter-item"><span class="ch-num">Ch.7</span><div><div class="ch-title">Cash Flow Is King</div><div class="ch-desc">A weekly cash flow tracker that keeps you solvent even in slow months.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.8</span><div><div class="ch-title">Your Sales System</div><div class="ch-desc">A repeatable sales process so new customers stop depending on you randomly stumbling into them.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.9</span><div><div class="ch-title">Operations That Don't Rely on You</div><div class="ch-desc">Use the Delegation Decision Tree to document processes and free yourself from being the bottleneck.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.10</span><div><div class="ch-title">Retention Is Revenue</div><div class="ch-desc">Simple loyalty and follow-up systems that make existing customers your most reliable income source.</div></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="phase-block">
+          <div class="phase-header" onclick="togglePhase(this)">
+            <div class="phase-num">4</div>
+            <div class="phase-title-wrap"><div class="phase-title">Grow with Intention</div><div class="phase-weeks">Weeks 8–10 · Chapters 11–12</div></div>
+            <div class="phase-chevron">▾</div>
+          </div>
+          <div class="phase-body">
+            <ul class="chapter-list">
+              <li class="chapter-item"><span class="ch-num">Ch.11</span><div><div class="ch-title">Marketing That Actually Works Here</div><div class="ch-desc">A 6-week content calendar built for the platforms your local customers actually use — no big ad budget needed.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.12</span><div><div class="ch-title">Revenue Goals You Can Actually Hit</div><div class="ch-desc">The Revenue Reverse Planner: set weekly targets grounded in reality so growth feels achievable, not fictional.</div></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="phase-block">
+          <div class="phase-header" onclick="togglePhase(this)">
+            <div class="phase-num">5</div>
+            <div class="phase-title-wrap"><div class="phase-title">Think and Lead Like a CEO</div><div class="phase-weeks">Weeks 11–13 · Chapters 13–15</div></div>
+            <div class="phase-chevron">▾</div>
+          </div>
+          <div class="phase-body">
+            <ul class="chapter-list">
+              <li class="chapter-item"><span class="ch-num">Ch.13</span><div><div class="ch-title">Protecting Your Profit</div><div class="ch-desc">Separate business from personal money and build a savings buffer. Tax guidance is localised per edition.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.14</span><div><div class="ch-title">The Mindset Gap</div><div class="ch-desc">Identify the thinking patterns silently capping your growth — and replace them with a CEO mindset.</div></div></li>
+              <li class="chapter-item"><span class="ch-num">Ch.15</span><div><div class="ch-title">Your 90-Day Profit Review</div><div class="ch-desc">A guided audit that shows exactly how far you've come — and what to focus on next.</div></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BONUS -->
+  <section class="bonus-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" style="color:rgba(255,255,255,.4)">Included in Every Edition</div>
+        <h2 style="color:#fff">🎁 The Profit Toolkit — 5 Ready-to-Use Templates</h2>
+        <p style="color:rgba(255,255,255,.5)">No building from scratch. Fill, use, and grow.</p>
+      </div>
+      <div class="bonus-grid">
+        <div class="bonus-card"><div class="bonus-icon">📸</div><div class="bonus-title">30-Day Profit Snapshot Worksheet</div><div class="bonus-desc">Know your real profit number in under 30 minutes.</div></div>
+        <div class="bonus-card"><div class="bonus-icon">🎯</div><div class="bonus-title">Core Offer Finder Matrix</div><div class="bonus-desc">Find the one offer where 80% of your profit lives.</div></div>
+        <div class="bonus-card"><div class="bonus-icon">⭐</div><div class="bonus-title">Customer Value Scorecard</div><div class="bonus-desc">Stop wasting energy on customers who drain your business.</div></div>
+        <div class="bonus-card"><div class="bonus-icon">💵</div><div class="bonus-title">Weekly Cash Flow Tracker</div><div class="bonus-desc">Stay solvent during slow months with a simple weekly tool.</div></div>
+        <div class="bonus-card"><div class="bonus-icon">📈</div><div class="bonus-title">Revenue Reverse Planner</div><div class="bonus-desc">Work backwards from your income goal to daily/weekly actions.</div></div>
+        <div class="bonus-card" style="background:rgba(255,255,255,.04);border-style:dashed;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+          <div class="bonus-icon">🔓</div>
+          <div class="bonus-title" style="color:rgba(255,255,255,.35)">Unlocked immediately</div>
+          <div class="bonus-desc">Everything downloads the moment your payment clears.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Reader Stories</div>
+        <h2>Results Across Three Markets</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars" style="font-size:13px">★★★★★</div>
+          <p class="testi-text">Chapter 4 showed me I was underpricing every single product. Once I saw the full cost breakdown — including NEPA and Paystack fees — I repriced within a week. My margin doubled in 30 days.</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--ng-light)">👩‍🍳</div>
+            <div>
+              <div class="testi-name">Adaeze O.</div>
+              <div class="testi-role">Food business, Enugu</div>
+              <span class="badge badge-ng testi-edition" style="font-size:10px;padding:2px 8px">🇳🇬 Nigeria Edition</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" style="font-size:13px">★★★★★</div>
+          <p class="testi-text">The US edition nailed my reality as a sole proprietor. The Schedule C section alone saved me from a tax headache. The revenue breakdown with a $15k/month baseline was exactly where I'm at.</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--us-light)">👨‍💼</div>
+            <div>
+              <div class="testi-name">Marcus T.</div>
+              <div class="testi-role">E-commerce operator, Texas</div>
+              <span class="badge badge-us testi-edition" style="font-size:10px;padding:2px 8px">🇺🇸 USA Edition</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" style="font-size:13px">★★★★★</div>
+          <p class="testi-text">The Making Tax Digital section was something no other business book covered. The UK edition speaks the language of a high street trader — Google Business Profile tips actually brought in three new clients.</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--uk-light)">👩‍🛍️</div>
+            <div>
+              <div class="testi-name">Priya S.</div>
+              <div class="testi-role">Market vendor, Birmingham</div>
+              <span class="badge badge-uk testi-edition" style="font-size:10px;padding:2px 8px">🇬🇧 UK Edition</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="who-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Is This For You?</div>
+        <h2>This Blueprint Is For You If…</h2>
+      </div>
+      <div class="who-grid">
+        <div class="who-card"><div class="who-check">✓</div><p class="who-text">You're a small business owner in fashion, food, beauty, retail, services, or trades — generating revenue but can't figure out why the money never stays.</p></div>
+        <div class="who-card"><div class="who-check">✓</div><p class="who-text">You want advice that matches your country's market — real taxes, real payment tools, real platforms. Not generic Western templates that ignore your reality.</p></div>
+        <div class="who-card"><div class="who-check">✓</div><p class="who-text">You want a system, not more motivation. You need a workbook that walks you through exactly what to do in the next 90 days.</p></div>
+        <div class="who-card"><div class="who-check">✓</div><p class="who-text">You've been in business at least 6 months and you're ready to stop winging it, set real revenue goals, and build something that actually scales.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="buy-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Choose Your Edition</div>
+        <h2>Pick the Blueprint Built for Your Market</h2>
+        <p>Same 90-day system — localised for your currency, your tax rules, your platforms, and your customers.</p>
+      </div>
+      <div class="buy-cards">
+        <!-- NIGERIA -->
+        <div class="buy-card featured">
+          <div class="buy-card-badge-wrap"><span class="badge badge-ng">🔶 Most Popular</span></div>
+          <div class="buy-flag">🇳🇬</div>
+          <h3>Nigeria Edition</h3>
+          <div class="buy-card-market">For Nigerian small business owners</div>
+          <div class="buy-card-price">$15 <span class="buy-card-original">$21.43</span></div>
+          <div class="buy-card-save">Use PROFIT30 → save $6.43</div>
+          <div class="buy-coupon"><div class="buy-coupon-label">Coupon code at checkout:</div><div class="buy-coupon-code">PROFIT30</div></div>
+          <ul class="buy-includes">
+            <li>Full NGN profit audit with Paystack, NEPA costs</li>
+            <li>Naira-denominated revenue examples</li>
+            <li>Nigerian platform marketing calendar</li>
+            <li>5 Profit Toolkit templates included</li>
+          </ul>
+          <a class="btn btn-ng btn-full gumroad-button" href="https://everbizlobby.gumroad.com/l/ezpah" data-gumroad-overlay-checkout="true" target="_blank">Buy Nigeria Edition →</a>
+          <p class="buy-guarantee">🔒 Instant download · Secure Gumroad checkout</p>
+        </div>
+        <!-- USA -->
+        <div class="buy-card">
+          <div class="buy-flag">🇺🇸</div>
+          <h3>USA Edition</h3>
+          <div class="buy-card-market">For American small business owners</div>
+          <div class="buy-card-price">$8.50 <span class="buy-card-original">$12.14</span></div>
+          <div class="buy-card-save">Use PROFIT30 → save $3.64</div>
+          <div class="buy-coupon"><div class="buy-coupon-label">Coupon code at checkout:</div><div class="buy-coupon-code">PROFIT30</div></div>
+          <ul class="buy-includes">
+            <li>$15k/month USD revenue benchmark</li>
+            <li>Schedule C, quarterly tax guidance</li>
+            <li>Stripe, Square, QuickBooks integration</li>
+            <li>Google Business Profile & Nextdoor tips</li>
+          </ul>
+          <a class="btn btn-us btn-full gumroad-button" href="https://everbizlobby.gumroad.com/l/fckjh" data-gumroad-overlay-checkout="true" target="_blank">Buy USA Edition →</a>
+          <p class="buy-guarantee">🔒 Instant download · Secure Gumroad checkout</p>
+        </div>
+        <!-- UK -->
+        <div class="buy-card">
+          <div class="buy-flag">🇬🇧</div>
+          <h3>UK Edition</h3>
+          <div class="buy-card-market">For British small business owners</div>
+          <div class="buy-card-price">$8.50 <span class="buy-card-original">$12.14</span></div>
+          <div class="buy-card-save">Use PROFIT30 → save $3.64</div>
+          <div class="buy-coupon"><div class="buy-coupon-label">Coupon code at checkout:</div><div class="buy-coupon-code">PROFIT30</div></div>
+          <ul class="buy-includes">
+            <li>£12k/month GBP revenue baseline</li>
+            <li>HMRC Self Assessment & MTD compliance</li>
+            <li>GoCardless, SumUp, Xero, PayPal Business</li>
+            <li>A4 format · UK customer examples</li>
+          </ul>
+          <a class="btn btn-uk btn-full gumroad-button" href="https://everbizlobby.gumroad.com/l/shnjmh" data-gumroad-overlay-checkout="true" target="_blank">Buy UK Edition →</a>
+          <p class="buy-guarantee">🔒 Instant download · Secure Gumroad checkout</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="eyebrow" style="color:rgba(255,255,255,.35);margin-bottom:8px">Free Weekly Tips</div>
+        <h2>Get Smarter Every Week</h2>
+        <p>Pricing strategies, cash flow tips, and growth ideas — no fluff, always free.</p>
+        <div class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="your@email.com">
+          <button class="btn btn-orange">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">EverBiz<span>Lobby</span></div>
+          <p>Practical profit systems for small business owners in Nigeria, the USA, and the UK. Built for your market — not someone else's.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="https://everbizlobby.gumroad.com/l/ezpah" target="_blank">🇳🇬 Nigeria Edition — $15</a>
+          <a href="https://everbizlobby.gumroad.com/l/fckjh" target="_blank">🇺🇸 USA Edition — $8.50</a>
+          <a href="https://everbizlobby.gumroad.com/l/shnjmh" target="_blank">🇬🇧 UK Edition — $8.50</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#" onclick="showPage('about')">About Us</a>
+          <a href="#" onclick="showPage('blog')">Blog</a>
+          <a href="https://everbizlobby.gumroad.com" target="_blank">Gumroad Store</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EverBizLobby. All rights reserved.</span>
+        <span>🔒 Payments by Gumroad · SSL Encrypted · Instant Delivery</span>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ══════════════ EDITIONS PAGE ══════════════ -->
+<main id="page-editions" class="page">
+  <div class="urgency-banner">⏰ <strong>Limited-Time:</strong> Use code <strong>PROFIT30</strong> at checkout for 30% off all editions.</div>
+  <div class="container">
+    <div style="padding:48px 0 32px;border-bottom:1px solid var(--paper-3);margin-bottom:48px">
+      <div class="eyebrow" style="margin-bottom:8px">One Blueprint · Three Markets</div>
+      <h1 style="font-family:var(--ff-d);font-size:clamp(28px,4vw,46px);letter-spacing:-.02em;color:var(--ink);margin-bottom:10px">Choose Your Edition</h1>
+      <p style="font-size:16px;color:var(--ink-3);font-weight:300;max-width:580px">Same proven 90-day system — fully localised for your currency, tax system, payment tools, and market reality.</p>
+    </div>
+
+    <!-- 3 EDITION CARDS -->
+    <div class="editions-grid" style="margin-bottom:72px">
+      <!-- NG -->
+      <div class="ed-card ng">
+        <div class="ed-card-cover" style="background:linear-gradient(145deg,#0f2319,#1a3a2a,#2d6644)">
+          <div class="ed-card-badge"><span class="badge badge-gold">🔶 Most Popular</span></div>
+          <div class="ed-card-flag">🇳🇬</div>
+          <div class="ed-card-name">Nigeria Edition</div>
+        </div>
+        <div class="ed-card-body">
+          <div class="ed-card-price-row">
+            <span class="ed-card-price">$15</span>
+            <span class="ed-card-original">$21.43</span>
+          </div>
+          <div style="font-size:12px;color:var(--ng-mid);font-weight:600;margin-bottom:12px">Use PROFIT30 → save $6.43</div>
+          <p class="ed-card-description">Built specifically for Nigerian small business owners. Uses naira examples, accounts for NEPA, Paystack fees, and naira depreciation. Marketing advice covers WhatsApp, Instagram, and Nigerian customer behaviour. Tax section covers informal and formal business structures.</p>
+          <div class="ed-card-tags">
+            <span class="badge badge-ng" style="font-size:10px">NGN figures</span>
+            <span class="badge badge-ng" style="font-size:10px">NEPA & Paystack</span>
+            <span class="badge badge-ng" style="font-size:10px">WhatsApp marketing</span>
+            <span class="badge badge-gold" style="font-size:10px">A4 format</span>
+          </div>
+          <a class="btn btn-ng btn-full gumroad-button ed-card-cta" href="https://everbizlobby.gumroad.com/l/ezpah" data-gumroad-overlay-checkout="true" target="_blank">Buy Nigeria Edition — $15</a>
+        </div>
+      </div>
+      <!-- US -->
+      <div class="ed-card us">
+        <div class="ed-card-cover" style="background:linear-gradient(145deg,#0f1830,#1a2540,#2d5a8e)">
+          <div class="ed-card-flag">🇺🇸</div>
+          <div class="ed-card-name">USA Edition</div>
+        </div>
+        <div class="ed-card-body">
+          <div class="ed-card-price-row">
+            <span class="ed-card-price">$8.50</span>
+            <span class="ed-card-original">$12.14</span>
+          </div>
+          <div style="font-size:12px;color:var(--us-mid);font-weight:600;margin-bottom:12px">Use PROFIT30 → save $3.64</div>
+          <p class="ed-card-description">Adapted for sole proprietors, LLCs, and micro-businesses across the United States. Revenue benchmark of $15,000/month in USD. Tax guidance covers Schedule C filing and quarterly estimated payments. Payment tools: Stripe, Square, Venmo Business, QuickBooks.</p>
+          <div class="ed-card-tags">
+            <span class="badge badge-us" style="font-size:10px">USD figures</span>
+            <span class="badge badge-us" style="font-size:10px">Schedule C</span>
+            <span class="badge badge-us" style="font-size:10px">Stripe & Square</span>
+            <span class="badge badge-gold" style="font-size:10px">US Letter format</span>
+          </div>
+          <a class="btn btn-us btn-full gumroad-button ed-card-cta" href="https://everbizlobby.gumroad.com/l/fckjh" data-gumroad-overlay-checkout="true" target="_blank">Buy USA Edition — $8.50</a>
+        </div>
+      </div>
+      <!-- UK -->
+      <div class="ed-card uk">
+        <div class="ed-card-cover" style="background:linear-gradient(145deg,#0f0f28,#1a1a40,#4040a0)">
+          <div class="ed-card-flag">🇬🇧</div>
+          <div class="ed-card-name">UK Edition</div>
+        </div>
+        <div class="ed-card-body">
+          <div class="ed-card-price-row">
+            <span class="ed-card-price">$8.50</span>
+            <span class="ed-card-original">$12.14</span>
+          </div>
+          <div style="font-size:12px;color:var(--uk-mid);font-weight:600;margin-bottom:12px">Use PROFIT30 → save $3.64</div>
+          <p class="ed-card-description">Designed for England, Scotland, Wales, and Northern Ireland. Revenue baseline of £12,000/month. Tax section covers HMRC Self Assessment and Making Tax Digital (MTD) obligations. Payment tools: GoCardless, SumUp, Square, Xero. Formatted to A4 with UK examples throughout.</p>
+          <div class="ed-card-tags">
+            <span class="badge badge-uk" style="font-size:10px">GBP figures</span>
+            <span class="badge badge-uk" style="font-size:10px">HMRC & MTD</span>
+            <span class="badge badge-uk" style="font-size:10px">GoCardless</span>
+            <span class="badge badge-gold" style="font-size:10px">A4 format</span>
+          </div>
+          <a class="btn btn-uk btn-full gumroad-button ed-card-cta" href="https://everbizlobby.gumroad.com/l/shnjmh" data-gumroad-overlay-checkout="true" target="_blank">Buy UK Edition — $8.50</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPARISON TABLE -->
+    <div class="comparison-section" style="padding:0 0 80px">
+      <div class="section-header">
+        <div class="eyebrow">Side by Side</div>
+        <h2>Edition Comparison</h2>
+        <p>Every edition contains the full 90-day system. Here's what's different between them.</p>
+      </div>
+      <div style="overflow-x:auto;border-radius:var(--r-lg);border:1px solid var(--paper-3);box-shadow:var(--shadow)">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th><div class="compare-header-ng">🇳🇬 Nigeria</div></th>
+              <th><div class="compare-header-us">🇺🇸 USA</div></th>
+              <th><div class="compare-header-uk">🇬🇧 UK</div></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="feature-name">Price</td><td class="col-ng">$15</td><td class="col-us">$8.50</td><td class="col-uk">$8.50</td></tr>
+            <tr><td class="feature-name">Revenue currency</td><td class="col-ng">NGN / USD</td><td class="col-us">USD</td><td class="col-uk">GBP</td></tr>
+            <tr><td class="feature-name">Monthly revenue benchmark</td><td>Nigerian market</td><td class="col-us">$15,000/mo</td><td class="col-uk">£12,000/mo</td></tr>
+            <tr><td class="feature-name">Tax guidance</td><td class="col-ng">Informal & formal biz</td><td class="col-us">Schedule C, quarterly</td><td class="col-uk">HMRC, MTD</td></tr>
+            <tr><td class="feature-name">Payment tools covered</td><td class="col-ng">Paystack, Flutterwave</td><td class="col-us">Stripe, Square, Venmo</td><td class="col-uk">GoCardless, SumUp, Xero</td></tr>
+            <tr><td class="feature-name">Marketing channels</td><td class="col-ng">WhatsApp, Instagram NG</td><td class="col-us">Google, Facebook, Nextdoor</td><td class="col-uk">Google Business, FB Groups</td></tr>
+            <tr><td class="feature-name">Local cost considerations</td><td class="col-ng">NEPA, naira, data</td><td class="col-us">Delivery, utilities, wages</td><td class="col-uk">Energy, courier, VAT</td></tr>
+            <tr><td class="feature-name">Document format</td><td class="col-ng">A4</td><td class="col-us">US Letter (8.5×11)</td><td class="col-uk">A4</td></tr>
+            <tr><td class="feature-name">90-day system</td><td class="col-ng"><span class="check">✓</span></td><td class="col-us"><span class="check">✓</span></td><td class="col-uk"><span class="check">✓</span></td></tr>
+            <tr><td class="feature-name">15 chapters · 5 phases</td><td class="col-ng"><span class="check">✓</span></td><td class="col-us"><span class="check">✓</span></td><td class="col-uk"><span class="check">✓</span></td></tr>
+            <tr><td class="feature-name">5 Profit Toolkit templates</td><td class="col-ng"><span class="check">✓</span></td><td class="col-us"><span class="check">✓</span></td><td class="col-uk"><span class="check">✓</span></td></tr>
+            <tr><td class="feature-name">Instant PDF download</td><td class="col-ng"><span class="check">✓</span></td><td class="col-us"><span class="check">✓</span></td><td class="col-uk"><span class="check">✓</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ══════════════ ABOUT PAGE ══════════════ -->
+<main id="page-about" class="page">
+  <section class="about-hero">
+    <div class="container">
+      <div class="about-inner">
+        <div>
+          <div class="hero-eyebrow" style="margin-bottom:16px"><div class="hero-eyebrow-line"></div><span>Who We Are</span></div>
+          <h1>Built by Small Business People, for Small Business People</h1>
+          <p>EverBizLobby was created because the business content that dominates the internet wasn't written for most of the world's small business owners.</p>
+          <p>It wasn't written for Naira. It wasn't written for NEPA. It wasn't written for HMRC or Making Tax Digital or the realities of running a market stall in Birmingham or a boutique in Lagos or a service business in Texas.</p>
+          <p>The Profit Blueprint is our answer: a fully localised 90-day workbook that meets you where you actually are — in your currency, your tax system, and your market.</p>
+          <a class="btn btn-ng btn-lg" href="#" onclick="showPage('editions')" style="margin-top:20px">See All Editions →</a>
+        </div>
+        <div style="background:linear-gradient(145deg,#0f2319,#1a3a2a);border-radius:var(--r-lg);padding:48px;text-align:center;color:#fff">
+          <div style="font-size:60px;margin-bottom:16px">🌍</div>
+          <div style="font-family:var(--ff-d);font-size:20px;line-height:1.45;margin-bottom:14px">"Real numbers. Real markets. Real results."</div>
+          <div style="display:flex;justify-content:center;gap:16px;margin-top:20px;flex-wrap:wrap">
+            <span class="badge badge-ng">🇳🇬 Nigeria</span>
+            <span class="badge badge-us">🇺🇸 USA</span>
+            <span class="badge badge-uk">🇬🇧 UK</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div><div class="stat-num">3</div><div class="stat-label">Localised editions</div></div>
+        <div><div class="stat-num">15</div><div class="stat-label">Chapters per edition</div></div>
+        <div><div class="stat-num">90</div><div class="stat-label">Day action system</div></div>
+        <div><div class="stat-num">5</div><div class="stat-label">Free toolkit templates</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ══════════════ BLOG PAGE ══════════════ -->
+<main id="page-blog" class="page">
+  <div class="container">
+    <div style="padding:48px 0 32px;border-bottom:1px solid var(--paper-3);margin-bottom:40px">
+      <h1 style="font-family:var(--ff-d);font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;color:var(--ink);margin-bottom:8px">The EverBiz Blog</h1>
+      <p style="font-size:16px;color:var(--ink-3);font-weight:300">Practical business insights across three markets.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-cover" style="background:linear-gradient(135deg,#e8f0eb,#c8ddd0)">💰</div>
+        <div class="blog-body">
+          <div class="blog-cat">🇳🇬 Nigeria · Pricing</div>
+          <div class="blog-title">The Real Cost of Running a Business in Nigeria That Nobody Talks About</div>
+          <div class="blog-excerpt">Generator fuel, Paystack fees, naira fluctuation — here's how to price when your costs are always changing.</div>
+          <div class="blog-footer"><span style="color:var(--ink-4)">EverBiz Team</span><span class="blog-read">6 min →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-cover" style="background:linear-gradient(135deg,#e6eff7,#b5d4f4)">📊</div>
+        <div class="blog-body">
+          <div class="blog-cat">🇺🇸 USA · Tax</div>
+          <div class="blog-title">Schedule C Basics Every US Sole Proprietor Should Know</div>
+          <div class="blog-excerpt">A plain-English guide to what Schedule C is, what you can deduct, and when to bring in a CPA.</div>
+          <div class="blog-footer"><span style="color:var(--ink-4)">EverBiz Team</span><span class="blog-read">5 min →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-cover" style="background:linear-gradient(135deg,#eeeeff,#c0c0f0)">🇬🇧</div>
+        <div class="blog-body">
+          <div class="blog-cat">🇬🇧 UK · Compliance</div>
+          <div class="blog-title">Making Tax Digital: What UK Small Business Owners Need to Know Now</div>
+          <div class="blog-excerpt">MTD is expanding. Here's what it means for sole traders, what records you need, and which tools actually help.</div>
+          <div class="blog-footer"><span style="color:var(--ink-4)">EverBiz Team</span><span class="blog-read">7 min →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-cover" style="background:linear-gradient(135deg,#fdf6e3,#f8e9b8)">💵</div>
+        <div class="blog-body">
+          <div class="blog-cat">All Markets · Cash Flow</div>
+          <div class="blog-title">Why Profitable Businesses Still Run Out of Cash</div>
+          <div class="blog-excerpt">Profit and cash flow are not the same thing. Here's the difference — and how to fix it in 30 minutes a week.</div>
+          <div class="blog-footer"><span style="color:var(--ink-4)">EverBiz Team</span><span class="blog-read">5 min →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-cover" style="background:linear-gradient(135deg,#e8f4e8,#b8ddb8)">🎯</div>
+        <div class="blog-body">
+          <div class="blog-cat">All Markets · Marketing</div>
+          <div class="blog-title">How to Get Consistent Orders Without Spending on Ads</div>
+          <div class="blog-excerpt">A 6-week content system built for the local platforms your customers actually use — wherever you are.</div>
+          <div class="blog-footer"><span style="color:var(--ink-4)">EverBiz Team</span><span class="blog-read">7 min →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-cover" style="background:linear-gradient(135deg,#f0e8f0,#d4b8d4)">🧠</div>
+        <div class="blog-body">
+          <div class="blog-cat">All Markets · Mindset</div>
+          <div class="blog-title">From Sole Trader to CEO: The Mindset Shift That Changes Everything</div>
+          <div class="blog-excerpt">Moving from doing everything yourself to running a system is mostly a mental shift. Here's how to make it.</div>
+          <div class="blog-footer"><span style="color:var(--ink-4)">EverBiz Team</span><span class="blog-read">4 min →</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+// PAGE NAV
+function showPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  const el=document.getElementById('nav-'+name);
+  if(el)el.classList.add('active');
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+
+// EDITION TABS
+function switchTab(ed){
+  ['ng','us','uk'].forEach(e=>{
+    document.getElementById('tab-'+e).className='edition-tab';
+    document.getElementById('panel-'+e).classList.remove('active');
+  });
+  document.getElementById('tab-'+ed).className='edition-tab active-'+ed;
+  document.getElementById('panel-'+ed).classList.add('active');
+}
+
+// PHASE ACCORDION
+function togglePhase(h){h.parentElement.classList.toggle('open')}
+
+// COPY COUPON
+function copyCode(){
+  navigator.clipboard.writeText('PROFIT30').then(()=>{
+    const b=document.getElementById('copyBtn');
+    b.textContent='✓ Copied';b.style.color='var(--ng-mid)';
+    setTimeout(()=>{b.textContent='Copy';b.style.color=''},2000);
+  });
+}
+</script>
+</body>
+</html>
